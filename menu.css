@@ -1,0 +1,541 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Teko';
+    background-color: #FFFAE6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 150px;
+    background-color: #FFFAE6;
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid #D8AE7E;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.navbar {
+    margin-right: 10px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    margin-left: 90px;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+}
+
+.navbar ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    display: block;
+    margin-top: 5px;
+    left: 0;
+    background: rgb(255, 132, 0);
+    transition: width 0.4s ease, left 0.4s ease;
+    border-radius: 50px;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+.navbar ul li a.active {
+    color:rgb(255, 132, 0);
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    margin-left: 330px; /* Align icons to the right */
+    margin-top: -35px;
+}
+
+.icons a {
+    text-decoration: none;
+    margin-left: 20px; /* Add margin between icons */
+}
+
+.icons img {
+    height: 30px;
+    width: 30px;
+}
+
+.icons span {
+    position: relative; 
+    margin-left: 5px;
+    color: #FF6F00;
+    font-size: 30px;
+    top: -10px; 
+}
+
+.user {
+    height: 50px;
+    width: 50px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #FFFAE6; 
+    background-color: rgb(255, 94, 0);
+    border-radius: 50%; 
+    margin-left: 20px; 
+    text-align: center;
+}
+.icons a {
+
+    font-size: 25px;
+    color: black;
+
+}
+
+.icons .user {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 50px; 
+    background-color: #FFFAE6;
+    min-width: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.icons .user:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+    
+}
+
+.menu1 h1{
+
+    margin-left: 250px;
+    margin-top: 50px;
+    font-size: 40px;
+    color: #6F4E37;
+}
+
+.menu1 h4 {
+
+    margin-left: 250px;
+    margin-top: -30px;
+    margin-bottom: 80px;
+    font-size: 20px;
+    color: #6F4E37;
+
+}
+
+.boxlo {
+    width: 1415px; 
+    height: 120px; 
+    background-color: #6F4E37;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto; 
+    border-radius: 10px;
+
+}
+
+
+.boxlo h2 {
+
+    font-size: 40px;
+    margin-left: -1200px;
+    color: #FFFAE6;
+
+}
+
+
+.prods {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 220px;
+}
+.product-box {
+    width: 300px;
+    border: 1px solid #D8AE7E;
+    text-align: center;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+.product-box img {
+    max-width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+   
+}
+
+.product-box h3 {
+    margin-top: 10px;
+    font-size: 30px;
+    color: #000000;
+
+}
+.product-box p {
+    margin-top: -25px;
+    font-size: 25px;
+    color: #000000;
+}
+
+.product-box button {
+
+
+    background-color: #FFFAE6;
+    color: #FF6F00;
+    border: 1px solid #D8AE7E;
+    border-radius: 10px;
+    width: 250px;
+    font-size: 25px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    font-family: 'Teko';
+
+
+}
+
+.product-box button:hover {
+
+    background-color: #FF6F00;
+    color: #FFFAE6;
+    border: 1px solid #D8AE7E;
+
+}
+
+.addtocart  {
+
+    margin-bottom:30px;
+
+}
+
+/* ------------------------Products--------------------------- */
+
+.product  img {
+
+    height: 550px;
+    width: 480px;
+    margin-left: 240px;
+    border-radius: 10px;
+    margin-top: -180px;
+
+}
+
+.product a{
+    text-decoration: none;
+    margin-left: 240px;
+    position: relative;
+    top: 60px;
+    font-size: 17px;
+    color: #FF6F00;
+}
+
+.product  h1 {
+
+    margin-left: 800px;
+    margin-top: 180px;
+    font-size: 40px;
+}
+
+.product h2 {
+
+    margin-left: 800px;
+    margin-top: -425px;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.product p {
+
+    margin-left: 800px;
+    margin-top: 25px;
+    font-size: 30px;
+
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    margin-left: 895px;
+    margin-top: -80px;
+}
+.quantity-selector button {
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    text-align: center;
+    line-height: 1;
+    background-color: #FFFAE6;
+    border: 1px solid #D8AE7E;
+}
+.quantity-selector input {
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    margin: 0 10px;
+    background-color: #FFFAE6;
+    border: 1px solid #D8AE7E;
+    font-size: 20px;
+}
+
+.form button {
+    background-color: #FFFAE6;
+    color: #FF6F00;
+    border: 1px solid #D8AE7E;
+    border-radius: 5px;
+    width: 250px;
+    height: 40px;
+    font-size: 28px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 90px;
+    margin-left: 20px;
+    font-family: 'Teko';
+    position: relative; 
+    left: 780px; 
+
+}
+
+.form button:hover {
+    background-color: #FF6F00;
+    color: #FFFAE6;
+    border: 1px solid #D8AE7E;
+}
+
+form .jp {
+    background-color: #FFFAE6;
+    color: #FF6F00;
+    border: 1px solid #D8AE7E;
+    border-radius: 5px;
+    width: 250px;
+    height: 40px;
+    font-size: 28px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 20px;
+    font-family: 'Teko';
+    position: relative; 
+    left: 1120px; 
+    top: -150px;
+
+}
+
+.form .jp:hover {
+    background-color: #FF6F00;
+    color: #FFFAE6;
+    border: 1px solid #D8AE7E;
+}
+
+
+.form2 {
+
+    margin-top: -130px;
+    margin-left: 300px;
+
+}
+
+.size .size-label {
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    font-size: 25px;
+    
+}
+
+.size .size-label input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.size .radio-button {
+    display: inline-block;
+    width: 80px; 
+    height: 35px;
+    line-height: 39px; 
+    border: 2px solid #D8AE7E;
+    border-radius: 5px; 
+    background-color: #D8AE7E;
+    transition: background-color 0.3s;
+    position: relative;
+    text-align: center;
+    left: 785px;
+    margin-left: 15px;
+}
+
+.size .size-label input[type="radio"]:checked + .radio-button {
+    background-color: #6F4E37;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.icons span {
+    position: relative; 
+    margin-left: 5px;
+    color: #FF6F00;
+    font-size: 30px;
+    top: -10px; 
+}
+
+.amtdue h6 {
+
+    font-size: 35px;
+    font-weight: bold;
+    margin-left: 800px;
+    margin-top: 30px;
+
+}
+
+.product h5 {
+
+    margin-left: 800px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 80px;
+    margin-bottom: -130px;
+    position: relative;
+    top: 20px;
+}
+
+.amtdue p {
+
+    margin-top: -85px;
+    font-size: 18px;
+    font-weight: normal;
+    margin-left: 800px;
+
+}
+
+.payment h1 {
+
+    margin-top: 20px;
+    margin-left: 800px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+
+.payment input {
+
+   position: relative;
+   top: -25px;
+    margin-left: 800px;
+    height: 20px;
+    width: 20px;
+}
+
+.payment label {
+    position: relative;
+    top: -25px;
+    font-size: 30px;
+    font-weight: normal;
+
+}
+
+footer {
+
+    margin-top: 100px;
+    height: 450px;
+    background-color: #6F4E37;
+
+}
+
+footer img {
+
+    margin-top: 50px;
+    margin-left: 70px;
+}
+
+footer h1 {
+
+    margin-left: 550px;
+    margin-top: -90px;
+    color: #FFFAE6;
+}
+
+.footcon p {
+
+    margin-left: 550px;
+    font-size: 25px;
+
+}
+
+.footpage h1 {
+
+    margin-left: 930px;
+    margin-top: -193px;
+    color: #FFFAE6;
+}
+
+.footpage p {
+
+    margin-left: 930px;
+    font-size: 25px;
+
+}
+
+.footpage p:hover {
+
+    text-decoration: underline;
+
+}
+.footpage a {
+
+    text-decoration: none;
+    color: black;
+}
+
+
+.footdev h1 {
+
+    margin-left: 1360px;
+    margin-top: -133px;
+    color: #FFFAE6;
+}
+
+.footdev p {
+
+    margin-left: 1360px;
+    font-size: 25px;
+
+}

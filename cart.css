@@ -1,0 +1,589 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Teko';
+    background-color: #FFFAE6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 150px;
+    background-color: #FFFAE6;
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid #D8AE7E;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.navbar {
+    margin-right: 100px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    margin-left: 90px;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+}
+
+.navbar ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    display: block;
+    margin-top: 5px;
+    left: 0;
+    background: rgb(255, 132, 0);
+    transition: width 0.4s ease, left 0.4s ease;
+    border-radius: 50px;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+.navbar ul li a.active {
+    color: rgb(255, 132, 0);
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    margin-left: 330px; /* Align icons to the right */
+    margin-top: -35px;
+}
+
+.icons a {
+    text-decoration: none;
+    margin-left: 20px; /* Add margin between icons */
+}
+
+.icons img {
+    height: 30px;
+    width: 30px;
+}
+
+.user {
+    height: 50px;
+    width: 50px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #FFFAE6; 
+    background-color: rgb(255, 94, 0);
+    border-radius: 50%; 
+    margin-left: 20px; 
+    text-align: center;
+}
+
+.icons .user {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 50px; 
+    background-color: #FFFAE6;
+    min-width: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.icons .user:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.cart-contain {
+    margin-top: 50px;
+}
+
+.head {
+    margin-top: 50px;
+    margin-left: 100px;
+    background-color: #6F4E37;
+    width: 1415px; 
+    height: 120px; 
+    display: flex;
+    margin: 0px auto; 
+    border-radius: 10px;
+    justify-content: space-between;
+}
+
+.head-ul {
+    margin-top: -10px;
+    padding: 20px;
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.head ul {
+    display: flex;
+    list-style: none;
+    margin-top: 20px;
+    padding: 20px;
+    margin-right: 30px;
+    font-size: 30px;
+    color: white;
+}
+
+.head ul li {
+    margin-left: 110px;
+}
+
+.prd-contain {
+    margin-top: 30px;
+}
+
+.product-template {
+    display: none;
+}
+
+.prd {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 0px; /* Adjusted for spacing between products */
+}
+
+.prd img {
+    height: 200px;
+    width: 170px;
+    border-radius: 10px;
+    margin-left: 240px; 
+    margin-top: 20px;
+}
+
+.divpro {
+    flex-grow: 1;
+    padding: 20px;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 150px;
+}
+
+.divpro h1 {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.divpro h2 {
+    font-weight: normal;
+    font-size: 22px;
+    margin-top: -10px; /* Adjusted spacing */
+}
+
+.divpro h3 {
+    font-weight: normal;
+    font-size: 25px;
+    margin-top: 10px; /* Adjusted spacing */
+}
+
+.unprice {
+    position: relative;
+    left: -355px;
+    top: -40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px; /* Ensure a fixed width */
+    margin-top: 100px; /* Adjusted spacing */
+}
+
+.unprice h1 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.unquan {
+    position: relative;
+    left: -310px;
+    top: -40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px; /* Ensure a fixed width */
+    
+    margin-top: 100px; /* Adjusted spacing */
+}
+
+.unquan button {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.unquan input {
+    font-size: 18px;
+    width: 30px;
+    text-align: center;
+}
+
+.untot {
+    position: relative;
+    left: -265px;
+    top: -40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px; /* Ensure a fixed width */
+    margin-top: 100px; /* Adjusted spacing */
+}
+
+.untot h1 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.delbut {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0;
+    margin-left: 75px;
+    left: -260px;
+    top: 10px;
+}
+
+.delbut button {
+    padding: 10px 15px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.delbut button:hover {
+    background-color: #ff1a1a;
+}
+
+.ch2 h1{
+    margin-top: 40px;
+    margin-left: 1520px;
+    font-size:30px;
+}  
+
+.ch2 button {
+    
+    font-family: 'Teko';
+    position: relative;
+    height: 40px;
+    width: 130px;
+    background-color: #FFFAE6;
+    color: #FF6F00;
+    border-radius: 5px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left:1540px;
+    border: 1px solid #D8AE7E;
+    top: -10px;
+    margin-bottom: 50px;
+
+}
+
+.ch2 button:hover {
+    background-color: #FF6F00;
+    color: #FFFAE6;
+}
+
+.icons span {
+    position: relative; 
+    margin-left: 5px;
+    color: #FF6F00;
+    font-size: 30px;
+    top: -10px; 
+}
+
+.emptycart {
+    text-align: center;
+    margin-top: 180px;
+    font-size: 25px;
+}
+
+.emptycart img {
+    width: 150px; 
+    height: 100px;
+
+}
+
+.check-contain {
+    margin-top: 30px;
+}
+
+
+.checcckk {
+    margin-top: 50px;
+    margin-left: 100px;
+    background-color: #D8AE7E;
+    width: 1415px; 
+    height: 165px; 
+    display: flex;
+    margin: 0px auto; 
+    border-radius: 10px;
+    justify-content: space-between;
+}
+
+.chehead img {
+
+    padding: 10px;
+    height: 35px;
+    width: 35px;
+}
+
+.chehead p {
+
+    margin-left: 50px;
+    margin-top: -55px;
+    font-size: 30px;
+
+}
+
+.chehead h1, h2 {
+
+    font-weight: 500;
+
+} 
+
+.chehead h1 {
+
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.chehead h2 {
+
+    margin-left: 50px;
+    margin-top: -45px;
+}
+
+
+.chehead address {
+
+    font-size: 25px;
+    margin-left: 50px;
+    margin-top: -47px;
+
+}
+
+/* --------------------------- */
+
+.che {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 0px; /* Adjusted for spacing between products */
+}
+
+.che img {
+    height: 200px;
+    width: 170px;
+    border-radius: 10px;
+    margin-left: 240px; 
+    margin-top: 20px;
+}
+
+
+.chpro {
+    flex-grow: 1;
+    padding: 20px;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 150px;
+}
+
+.chpro h1 {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.chpro h2 {
+    font-weight: normal;
+    font-size: 22px;
+    margin-top: -10px; /* Adjusted spacing */
+}
+
+.chpro h3 {
+    font-weight: normal;
+    font-size: 25px;
+    margin-top: 10px; /* Adjusted spacing */
+}
+
+.chprice {
+    position: relative;
+    left: -355px;
+    top: -40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px; /* Ensure a fixed width */
+    margin-top: 100px; /* Adjusted spacing */
+}
+
+.chprice p {
+    position: relative;
+    left: 43px;
+    top: -60px;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.chprice h1 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.chquan {
+    position: relative;
+    left: -310px;
+    top: -40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px; /* Ensure a fixed width */ 
+    margin-top: 100px; /* Adjusted spacing */
+}
+
+.chquan p {
+    position: relative;
+    left: 50px;
+    top: -60px;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.chquan h1 {
+    
+    font-size: 30px;
+    font-weight: normal;
+  
+}
+
+.chtot {
+    position: relative;
+    left: -265px;
+    top: -40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px; /* Ensure a fixed width */
+    margin-top: 100px; /* Adjusted spacing */
+}
+
+.chtot p {
+    position: relative;
+    left: 50px;
+    top: -60px;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.chtot h1 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+
+.ch h1 {
+    margin-top: 30px;
+    margin-left: 1540px;
+    font-size: 30px;
+}
+
+.ch h2 {
+    margin-top: 30px;
+    margin-left: 1455px;
+    font-size: 30px;
+}
+
+
+.ch button {
+    
+    font-family: 'Teko';
+    position: relative;
+    height: 40px;
+    width: 130px;
+    background-color: #FFFAE6;
+    color: #FF6F00;
+    border-radius: 5px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left:1540px;
+    border: 1px solid #D8AE7E;
+    top: -10px;
+    margin-bottom: 50px;
+
+}
+
+.ch button:hover {
+    background-color: #FF6F00;
+    color: #FFFAE6;
+}
+/* ---------------------------------- */
+
+.modal {
+    display: none; 
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 300px;
+    background-color: #FFFAE6;
+    border: 1px solid #D8AE7E;
+    z-index: 1000;
+    border-radius: 10px;
+}
+
+
+.modal-content {
+    padding: 20px;
+    text-align: center; 
+}
+
+.modal p {
+    font-size: 30px;
+}
+
